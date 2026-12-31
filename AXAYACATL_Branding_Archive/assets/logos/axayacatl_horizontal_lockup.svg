@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220">
+<rect width="800" height="220" fill="#09070B"/>
+<g transform="translate(110 110) scale(.42)" fill="none" stroke="#C9A8D8" stroke-width="8">
+<circle r="190"/><circle r="165"/><path d="M0 -155 35 -45 145 0 35 45 0 155 -35 45 -145 0 -35 -45Z"/>
+<path d="M-100 0Q0 -110 100 0Q0 110 -100 0Z"/><path d="M0 -60c-55 35 55 65 0 110"/>
+</g>
+<text x="225" y="115" font-family="Georgia,serif" font-size="62" fill="#E4D9E9" letter-spacing="4">AXAYACATL</text>
+<text x="228" y="155" font-family="Georgia,serif" font-size="16" fill="#C9A8D8" letter-spacing="5">A CURRENCY BEYOND CONVENTION</text>
+</svg>
